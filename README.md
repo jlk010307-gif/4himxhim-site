@@ -1,2 +1,2 @@
-# 4himxhim-site
-4himxhim.com static site with updated merch prices
+# 4himxhim site
+Updated merch prices.
